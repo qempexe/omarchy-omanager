@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.1.0
+
+- Install, Update and Remove for everything selected in a tab, with a confirmation, at most
+  50 waiting jobs, and the selected plugins listed as names you can click away.
+- Select all in a tab asks first, and replaces the selection only with plugins that action
+  can take.
+- Installing one bar widget asks where on the bar it goes, starting from the section its
+  plugin suggests.
+- The catalog is read in small steps and the previews are announced together, so the panel
+  stays smooth with a large catalog.
+- Works with Omarchy 4.6.
+
+Thanks to [TowhidMolla-Dev](https://github.com/TowhidMolla-Dev) for all of the above (#3, #4, #5).
+
 ## 2.0.4
 
 - On Omarchy 4.5, where the bar's window spans the screen, the panel didn't open, or
